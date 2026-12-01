@@ -27,7 +27,8 @@
 | --- | --- | --- |
 | [한끼주차](https://github.com/DOHYEON0330/hankki-parking) | 서울 맛집과 주변 공영주차장 통합 지도 서비스 · Spring MVC, MyBatis, Oracle | 서비스 관리자 영역, 팀 브랜치 통합·검증 (6명) |
 | [TNT](https://github.com/DOHYEON0330/TNT-capstone) | AI 기반 영상 썸네일·제목 추천 서비스 · FastAPI, Celery, Docker Compose | 팀장, 기획·전체 구조 설계 (캡스톤디자인, 4명) |
-| [주문 웹 클론](https://github.com/DOHYEON0330/react-order-web) | 맥도날드 주문 흐름을 구현한 React 프로젝트 · React, Context API | 데모 사이트 제작, 주문 흐름 구현, 팀 코드 통합 (5명) |
+| [주문 웹 클론](https://github.com/DOHYEON0330/react-order-web) | 맥도날드 주문 흐름을 구현한 React 프로젝트 · React, Context API | 데모 사이트 제작, 주문 흐름 구현, 팀 코드 통합 (5명) · [데모](https://mcdonalds-order-web.pages.dev/menus) |
+| [다트 점수 관리](https://github.com/DOHYEON0330/dart-score-manager) | 다트 게임 점수·순위 계산과 기록 조회 콘솔 프로그램 · Java, 파일 입출력 | 계층 구조 설계와 파일 저장소, 1인 구현 |
 
 ## 🤝 그 밖의 참여 프로젝트
 
